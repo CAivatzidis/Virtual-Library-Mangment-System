@@ -1,0 +1,142 @@
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+<100> <10>
+<101> <9>
+<102> <8>
+<103> <7>
+<104> <6>
+<105> <5>
+<106> <4>
+<107> <3>
+<108> <2>
+<109> <1>
+<200> <10>
+<201> <9>
+<202> <8>
+<203> <7>
+<204> <6>
+<205> <0>
+<206> <0>
+<207> <0>
+<208> <0>
+<209> <0>
+DISPLAY:
+<1>
+<100> , <10>
+<101> , <9>
+<102> , <8>
+<103> , <7>
+<104> , <6>
+<105> , <5>
+<2>
+<200> , <10>
+<201> , <9>
+<202> , <8>
+<203> , <7>
+Top Books:
+100 "Book 1" avg = 10
+200 "SciBook 1" avg = 10
+101 "Book 2" avg = 9
+201 "SciBook 2" avg = 9
+102 "Book 3" avg = 8
+202 "SciBook 3" avg = 8
+103 "Book 4" avg = 7
+203 "SciBook 4" avg = 7
+104 "Book 5" avg = 6
+204 "SciBook 5" avg = 6
+DONE!
+DONE!
+Top Books:
+200 "SciBook 1" avg = 10
+101 "Book 2" avg = 9
+201 "SciBook 2" avg = 9
+102 "Book 3" avg = 8
+202 "SciBook 3" avg = 8
+103 "Book 4" avg = 7
+203 "SciBook 4" avg = 7
+104 "Book 5" avg = 6
+204 "SciBook 5" avg = 6
+105 "Book 6" avg = 5
+Book 100 "Book 1" avg=10.0
+Book 109 "Book 10" avg=1.0
+NOT FOUND
+DONE
+Book 100 "Book 1 Updated" avg=10.0
+NOT FOUND
+Active Members:
+1000 "User1" loans = 11 reviews = 10
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+DONE!
+<100> <10>
+<101> <9>
+<102> <8>
+<103> <7>
+<104> <6>
+<105> <5>
+<300> <5>
+<301> <5>
+<106> <4>
+<107> <3>
+<108> <2>
+<109> <1>
+Number of Members:2
+Number of books:22
+Number of Active Loans: 0
+Average Ratings: 6.18

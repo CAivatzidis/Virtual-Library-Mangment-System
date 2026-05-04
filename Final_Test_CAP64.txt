@@ -1,0 +1,96 @@
+S 10
+G 1 "Fiction"
+G 2 "Science"
+
+BK 100 1 "Book 1"
+BK 101 1 "Book 2"
+BK 102 1 "Book 3"
+BK 103 1 "Book 4"
+BK 104 1 "Book 5"
+BK 105 1 "Book 6"
+BK 106 1 "Book 7"
+BK 107 1 "Book 8"
+BK 108 1 "Book 9"
+BK 109 1 "Book 10"
+BK 200 2 "SciBook 1"
+BK 201 2 "SciBook 2"
+BK 202 2 "SciBook 3"
+BK 203 2 "SciBook 4"
+BK 204 2 "SciBook 5"
+BK 205 2 "SciBook 6"
+BK 206 2 "SciBook 7"
+BK 207 2 "SciBook 8"
+BK 208 2 "SciBook 9"
+BK 209 2 "SciBook 10"
+
+M 1000 "User1"
+M 1001 "User2"
+
+# Fiction vivlia
+L 1000 100
+R 1000 100 10 ok
+L 1000 101
+R 1000 101 9 ok
+L 1000 102
+R 1000 102 8 ok
+L 1000 103
+R 1000 103 7 ok
+L 1000 104
+R 1000 104 6 ok
+L 1000 105
+R 1000 105 5 ok
+L 1000 106
+R 1000 106 4 ok
+L 1000 107
+R 1000 107 3 ok
+L 1000 108
+R 1000 108 2 ok
+L 1000 109
+R 1000 109 1 ok
+
+# Science vivlia
+L 1001 200
+R 1001 200 10 ok
+L 1001 201
+R 1001 201 9 ok
+L 1001 202
+R 1001 202 8 ok
+L 1001 203
+R 1001 203 7 ok
+L 1001 204
+R 1001 204 6 ok
+
+D
+PG 1
+PG 2
+PD
+
+TOP 10  
+
+L 1000 104
+R 1000 104 NA lost
+
+TOP 10  
+
+F "Book 1"
+F "Book 10"
+F "Non Existing"
+
+U 100 "Book 1 Updated"
+F "Book 1 Updated"
+F "Book 1"  
+
+AM
+
+BK 300 1 "Tie A"  
+BK 301 1 "Tie B"  
+L 1000 300
+R 1000 300 5 ok   
+L 1000 301
+R 1000 301 5 ok   
+
+PG 1
+
+X
+
+BF
